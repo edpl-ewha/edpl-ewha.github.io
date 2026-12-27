@@ -80,7 +80,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
   parts.sort((p,q)=>q.d-p.d);
 
   const ball=(lo,mid,hi)=>{const c=document.createElement('canvas');c.width=c.height=96;const k=c.getContext('2d'),r=k.createRadialGradient(34,30,4,48,48,46);r.addColorStop(0,hi);r.addColorStop(.45,mid);r.addColorStop(1,lo);k.fillStyle=r;k.beginPath();k.arc(48,48,46,0,7);k.fill();return c};
-  const tungsten=ball('#123a63','#3f7fb8','#d8efff'), sulfur=ball('#9a7f1c','#f0d45c','#fffbe0');
+  const metal=ball('#35093f','#7d2f8c','#f0cdf5'), sulfur=ball('#a87c00','#ffd83a','#fffbe0');
   const electron=ball('#0b3d8c','#3f86ea','#e4f0ff'), holeQ=ball('#8f1408','#ff5a42','#ffe6e0');
 
   const film=document.createElement('canvas'), pits=document.createElement('canvas'), layer=document.createElement('canvas');
@@ -113,9 +113,9 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
     for(const o of parts){
       const p=proj(...o.p);
       if(o.q){
-        const q=proj(...o.q), m=[(p[0]+q[0])/2,(p[1]+q[1])/2], w=S*.11;
-        line(p,q,w,'#17303a');line(p,m,w*.66,'#5b9bd0');line(m,q,w*.66,'#efd56a');
-      }else{const r=p[2]*(o.k?.155:.2);k.drawImage(o.k?sulfur:tungsten,p[0]-r,p[1]-r,r*2,r*2)}
+        const q=proj(...o.q), w=S*.11;
+        line(p,q,w,'#2b2b2e');line(p,q,w*.5,'#a3a3a8');
+      }else{const r=p[2]*(o.k?.155:.2);k.drawImage(o.k?sulfur:metal,p[0]-r,p[1]-r,r*2,r*2)}
     }
   }
 
