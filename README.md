@@ -1,1 +1,13 @@
-# edpl-ewha.github.io
+# EDPL homepage
+
+Website of the Emerging Device Physics Laboratory (EDPL), Ewha Womans University: https://edpl-ewha.github.io
+
+- `index.html`: all text, publications, members and news
+- `style.css`: layout and colours
+- `site.js`: menu, publication search and the opening drawing
+- `img/`: photos and journal covers
+- `fonts/`: Red Hat Display, Red Hat Text and Noto Sans KR, with their licences
+
+`fonts/noto-sans-kr.woff2` holds only the Korean characters the page uses. Rebuild it when new Korean text is added.
+
+Changes pushed to `main` go live within a few minutes.
