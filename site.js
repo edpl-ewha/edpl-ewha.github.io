@@ -80,7 +80,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
   parts.sort((p,q)=>q.d-p.d);
 
   const ball=(lo,mid,hi)=>{const c=document.createElement('canvas');c.width=c.height=96;const k=c.getContext('2d'),r=k.createRadialGradient(34,30,4,48,48,46);r.addColorStop(0,hi);r.addColorStop(.45,mid);r.addColorStop(1,lo);k.fillStyle=r;k.beginPath();k.arc(48,48,46,0,7);k.fill();return c};
-  const metal=ball('#1f0a4d','#5a2ca6','#d9c6ff'), sulfur=ball('#0a7f8c','#2fd3dc','#e6feff');
+  const metal=ball('#35093f','#7d2f8c','#f0cdf5'), sulfur=ball('#a87c00','#ffd83a','#fffbe0');
   const electron=ball('#0b3d8c','#3f86ea','#e4f0ff'), holeQ=ball('#8f1408','#ff5a42','#ffe6e0');
 
   const film=document.createElement('canvas'), pits=document.createElement('canvas'), layer=document.createElement('canvas');
