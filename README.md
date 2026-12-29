@@ -11,3 +11,5 @@ Website of the Emerging Device Physics Laboratory (EDPL), Ewha Womans University
 `fonts/noto-sans-kr.woff2` holds only the Korean characters the page uses. Rebuild it when new Korean text is added.
 
 Changes pushed to `main` go live within a few minutes.
+
+Visitor statistics: the last script in `index.html` sends page views to GoatCounter (no cookies). Sign in at https://edpl-ewha.goatcounter.com to see them.
