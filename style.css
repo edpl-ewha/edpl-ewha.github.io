@@ -67,7 +67,7 @@ summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.pi detail
 .members img,.nopic{width:min(100%,155px);aspect-ratio:4/5;object-fit:cover;background:#fff;margin-bottom:14px;border:1px solid var(--rule)}.members h3{font-size:19px}.members p{color:var(--soft);font-size:15px;margin-top:4px}.members .topics{color:var(--ink);line-height:1.4;margin:8px 0 6px}.members a{font-size:15px;margin-right:10px;display:inline-block}
 #alumni{padding-top:0;scroll-margin-top:28px}.alumni{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;align-items:start}.alumni ul{margin-top:14px;border-top:2px solid var(--ink)}
 .alumni li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}.alumni time{font-size:15px;color:var(--soft);line-height:1.65}
-.alumni h4{margin:0;font-size:17px;line-height:1.45;color:var(--ink)}.alumni h4 span{margin-left:6px;font-size:15px;font-weight:400;color:var(--soft)}.alumni p{font-size:15px;line-height:1.45;margin-top:2px}
+.alumni h4{margin:0;font-size:17px;line-height:1.45;color:var(--ink)}.alumni p{font-size:15px;line-height:1.45;margin-top:2px}
 
 .news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
 .news li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;border-top:1px solid var(--rule);padding:16px 0}.news time{font-size:15px;color:var(--red);font-weight:600;line-height:1.5}
