@@ -7,6 +7,7 @@ Website of the Emerging Device Physics Laboratory (EDPL), Ewha Womans University
 - `site.js`: menu, publication search and the opening drawing
 - `img/`: photos and journal covers
 - `fonts/`: Red Hat Display, Red Hat Text and Noto Sans KR, with their licences
+- `robots.txt`, `sitemap.xml`: let Google and Naver find the page
 
 `fonts/noto-sans-kr.woff2` holds only the Korean characters the page uses. Rebuild it when new Korean text is added.
 
