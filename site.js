@@ -174,7 +174,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
   function size(){
     const r=cv.getBoundingClientRect(), d=Math.min(devicePixelRatio||1,2); W=r.width;H=r.height;
     cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
-    wide=innerWidth>1000; S=wide?Math.min(W/31,H/15.5):Math.min(W/24.5,H/15.5); ox=wide?W*.72:W*.5; oy=H*(wide?.64:.62);
+    wide=innerWidth>1000; S=wide?Math.min(W/33,H/15.5):Math.min(W/24.5,H/15.5); ox=wide?W*.76:W*.5; oy=H*(wide?.64:.62);
     prepare(d);draw(1.2);
   }
   const loop=t=>{if(vis&&!still.matches&&t-last>32){last=t;draw(t/1000)}requestAnimationFrame(loop)};
