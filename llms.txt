@@ -1,0 +1,34 @@
+# Emerging Device Physics Laboratory (EDPL)
+
+> The Emerging Device Physics Laboratory (EDPL) at the Department of Physics, Ewha Womans University explores the physics underlying electrical and optical phenomena in low-dimensional semiconductors and hybrid nanostructures.
+
+EDPL combines nanofabrication, spatially resolved spectroscopy, scanning probe microscopy, and electrical transport measurements to study how charge carriers, excitons, photons, and plasmons interact at the nanoscale. The lab makes devices to understand physics, and uses physics to create new devices.
+
+The website is a single page; the links below go to sections of that page.
+
+## Research
+
+- [Main research areas](https://edpl-ewha.github.io/#research): fabrication of hybrid nanostructures; surface characterization by scanning probe microscopy; electrical characterization of semiconductor devices.
+- [On the cover](https://edpl-ewha.github.io/#covers): journal covers featuring work by the lab and its collaborators.
+
+## People
+
+- [People](https://edpl-ewha.github.io/#people): principal investigator Dong-Wook Kim, Professor, Department of Physics, Ewha Womans University (dwkim (at) ewha.ac.kr), and the lab members.
+- [Alumni](https://edpl-ewha.github.io/#alumni): graduation dates and current positions.
+
+## Publications
+
+- [Recent publications](https://edpl-ewha.github.io/#publications): papers since 2023, searchable by title, author or journal.
+- [Google Scholar profile](https://scholar.google.com/citations?user=e4M-kOcAAAAJ): the full journal list.
+
+## News
+
+- [News](https://edpl-ewha.github.io/#news): lab news items with dates.
+
+## Facilities
+
+- [Facilities](https://edpl-ewha.github.io/#facilities): clean-room fabrication, scanning probe microscopy, electrical measurement, and optics and simulation equipment.
+
+## Contact
+
+- [Contact](https://edpl-ewha.github.io/#contact): Prof. Dong-Wook Kim, Science Building, Room 513, Department of Physics, Ewha Womans University, 52 Ewhayeodae-gil, Seodaemun-gu, Seoul 03760, South Korea. Email: dwkim (at) ewha.ac.kr. Questions about research, collaboration or joining the lab are welcome.
